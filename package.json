@@ -1,0 +1,8 @@
+{
+  "name": "samurai-duel-lan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LAN relay server for Samurai Duel PC and Android",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
